@@ -1,0 +1,451 @@
+<html lang="fr" class="scroll-smooth"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAT'FÉ - Bar à Chats &amp; Café</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .subtle-gradient {
+            background: radial-gradient(circle at 50% 0%, rgba(255, 247, 237, 1) 0%, rgba(255, 255, 255, 1) 100%);
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+<link id="all-fonts-link-font-geist" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-geist">.font-geist { font-family: 'Geist', sans-serif !important; }</style><link id="all-fonts-link-font-roboto" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-roboto">.font-roboto { font-family: 'Roboto', sans-serif !important; }</style><link id="all-fonts-link-font-montserrat" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-montserrat">.font-montserrat { font-family: 'Montserrat', sans-serif !important; }</style><link id="all-fonts-link-font-poppins" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-poppins">.font-poppins { font-family: 'Poppins', sans-serif !important; }</style><link id="all-fonts-link-font-playfair" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;900&amp;display=swap"><style id="all-fonts-style-font-playfair">.font-playfair { font-family: 'Playfair Display', serif !important; }</style><link id="all-fonts-link-font-instrument-serif" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:wght@400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-instrument-serif">.font-instrument-serif { font-family: 'Instrument Serif', serif !important; }</style><link id="all-fonts-link-font-merriweather" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&amp;display=swap"><style id="all-fonts-style-font-merriweather">.font-merriweather { font-family: 'Merriweather', serif !important; }</style><link id="all-fonts-link-font-bricolage" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-bricolage">.font-bricolage { font-family: 'Bricolage Grotesque', sans-serif !important; }</style><link id="all-fonts-link-font-jakarta" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap"><style id="all-fonts-style-font-jakarta">.font-jakarta { font-family: 'Plus Jakarta Sans', sans-serif !important; }</style><link id="all-fonts-link-font-manrope" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap"><style id="all-fonts-style-font-manrope">.font-manrope { font-family: 'Manrope', sans-serif !important; }</style><link id="all-fonts-link-font-space-grotesk" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-space-grotesk">.font-space-grotesk { font-family: 'Space Grotesk', sans-serif !important; }</style><link id="all-fonts-link-font-work-sans" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700;800&amp;display=swap"><style id="all-fonts-style-font-work-sans">.font-work-sans { font-family: 'Work Sans', sans-serif !important; }</style><link id="all-fonts-link-font-pt-serif" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&amp;display=swap"><style id="all-fonts-style-font-pt-serif">.font-pt-serif { font-family: 'PT Serif', serif !important; }</style><link id="all-fonts-link-font-geist-mono" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-geist-mono">.font-geist-mono { font-family: 'Geist Mono', monospace !important; }</style><link id="all-fonts-link-font-space-mono" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap"><style id="all-fonts-style-font-space-mono">.font-space-mono { font-family: 'Space Mono', monospace !important; }</style><link id="all-fonts-link-font-quicksand" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-quicksand">.font-quicksand { font-family: 'Quicksand', sans-serif !important; }</style><link id="all-fonts-link-font-nunito" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700;800&amp;display=swap"><style id="all-fonts-style-font-nunito">.font-nunito { font-family: 'Nunito', sans-serif !important; }</style><link id="all-fonts-link-font-newsreader" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..800&amp;display=swap"><style id="all-fonts-style-font-newsreader">.font-newsreader { font-family: 'Newsreader', serif !important; }</style><link id="all-fonts-link-font-google-sans-flex" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-google-sans-flex">.font-google-sans-flex { font-family: 'Google Sans Flex', sans-serif !important; }</style><link id="all-fonts-link-font-oswald" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-oswald">.font-oswald { font-family: 'Oswald', sans-serif !important; }</style><link id="all-fonts-link-font-dm-sans" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-dm-sans">.font-dm-sans { font-family: 'DM Sans', sans-serif !important; }</style></head>
+<body class="text-zinc-500 antialiased selection:bg-orange-100 selection:text-orange-900 bg-white">
+
+<!-- Background (embed) added by Aura -->
+<div class="spline-container fixed top-0 w-full h-screen -z-10" data-alpha-mask="80" style="; mask-image: linear-gradient(to bottom, transparent, black 0%, black 80%, transparent); -webkit-mask-image: linear-gradient(to bottom, transparent, black 0%, black 80%, transparent)"><iframe src="data:image/jpeg;base64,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" frameborder="0" width="100%" height="100%"></iframe></div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 glass-nav border-b border-zinc-100">
+        <div class="max-w-6xl mx-auto px-6 h-14 flex items-center justify-between">
+            <a href="#" class="text-zinc-900 font-semibold tracking-tighter text-lg flex items-center gap-2 group">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="cat" class="lucide lucide-cat w-5 h-5 text-orange-600 transition-transform group-hover:-translate-y-0.5"><path d="M12 5c.67 0 1.35.09 2 .26 1.78-2 5.03-2.84 6.42-2.26 1.4.58-.42 7-.42 7 .57 1.07 1 2.24 1 3.44C21 17.9 16.97 21 12 21s-9-3-9-7.56c0-1.25.5-2.4 1-3.44 0 0-1.89-6.42-.5-7 1.39-.58 4.72.23 6.5 2.23A9.04 9.04 0 0 1 12 5Z"></path><path d="M8 14v.5"></path><path d="M16 14v.5"></path><path d="M11.25 16.25h1.5L12 17l-.75-.75Z"></path></svg>
+                CAT'FÉ
+            </a>
+            
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-500">
+                <a href="#concept" class="hover:text-zinc-900 transition-colors">Notre Histoire</a>
+                <a href="#galerie" class="hover:text-zinc-900 transition-colors">Le Lieu</a>
+                <a href="#residents" class="hover:text-zinc-900 transition-colors">Nos Chats</a>
+                <a href="#menu" class="hover:text-zinc-900 transition-colors">La Carte</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <a href="#reservation" class="hidden sm:inline-flex items-center justify-center h-8 px-4 text-xs font-medium text-white bg-zinc-900 rounded-md hover:bg-zinc-800 transition-all shadow-sm focus:outline-none focus:ring-2 focus:ring-zinc-500 focus:ring-offset-2">
+                    Je Réserve
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 md:pt-48 md:pb-24 subtle-gradient overflow-hidden">
+        <div class="max-w-6xl mx-auto px-6 text-center relative z-10">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-50 border border-orange-100 text-orange-800 text-xs font-medium mb-8">
+                <span class="relative flex h-2 w-2">
+                  <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-orange-400 opacity-75"></span>
+                  <span class="relative inline-flex rounded-full h-2 w-2 bg-orange-500"></span>
+                </span>
+                Ouvert aujourd'hui jusqu'à 19h
+            </div>
+            
+            <h1 class="text-5xl md:text-7xl font-semibold text-zinc-900 tracking-tight mb-6 leading-[1.1]">
+                Votre café quotidien, <br class="hidden md:block">
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-amber-600">la dose de ronron en plus.</span>
+            </h1>
+            
+            <p class="max-w-xl mx-auto text-lg md:text-xl text-zinc-500 leading-relaxed mb-10 font-light">
+                Dégustez des pâtisseries maison entouré de nos résidents félins. Le mélange parfait entre calme, caféine et câlins.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#reservation" class="w-full sm:w-auto inline-flex items-center justify-center h-10 px-6 text-sm font-medium text-white bg-zinc-900 rounded-lg hover:bg-zinc-800 transition-all shadow-sm group">
+                    Réserver une table
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-right" class="lucide lucide-arrow-right w-4 h-4 ml-2 transition-transform group-hover:translate-x-1"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </a>
+                <a href="#residents" class="w-full sm:w-auto inline-flex items-center justify-center h-10 px-6 text-sm font-medium text-zinc-600 bg-white border border-zinc-200 rounded-lg hover:bg-zinc-50 hover:text-zinc-900 transition-all">
+                    Rencontrer les chats
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Concept / Story Section (New) -->
+    <section class="bg-white border-zinc-100 border-b pt-24 pb-24" id="concept">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 gap-x-16 gap-y-16 items-center">
+                <div class="order-2 md:order-1 relative">
+                    <div class="absolute -top-4 -left-4 w-full h-full bg-orange-100 rounded-2xl"></div>
+                    <img src="default" alt="Cat cafe owner" class="relative w-full h-auto rounded-2xl shadow-sm border border-white object-cover" style="">
+                </div>
+                <div class="order-1 md:order-2">
+                    <h2 class="text-3xl font-semibold text-zinc-900 tracking-tight mb-6">Plus qu'un café, un refuge.</h2>
+                    <div class="space-y-6 text-lg font-light leading-relaxed">
+                        <p class="">
+                            Tout a commencé par un constat simple : Paris manque de douceur et nos refuges débordent. J'ai créé CAT'FÉ avec une mission double : offrir un havre de paix aux urbains stressés et une seconde chance aux félins délaissés.
+                        </p>
+                        <p class="">
+                            Ici, le temps ralentit. Nous avons conçu cet espace pour favoriser la ronronthérapie. Chaque résident a été recueilli auprès d'associations locales. Ils apprennent à refaire confiance à l'humain, à leur rythme, entre deux siestes sur nos fauteuils en velours.
+                        </p>
+                        <p class="text-zinc-900 font-medium">
+                            En venant prendre un café, vous ne faites pas que vous détendre : vous financez leurs soins, leur nourriture, et parfois, vous rencontrez le futur membre de votre famille.
+                        </p>
+                    </div>
+                    <div class="mt-8 pt-8 border-t border-zinc-100 flex items-center gap-4">
+                        <div class="flex -space-x-3">
+                            <img class="w-10 h-10 rounded-full border-2 border-white" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;q=80&amp;w=100&amp;h=100" alt="Sarah" style="">
+                            <img class="w-10 h-10 rounded-full border-2 border-white" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&amp;fit=crop&amp;q=80&amp;w=100&amp;h=100" alt="Marc" style="">
+                        </div>
+                        <div class="text-sm">
+                            <p class="font-medium text-zinc-900" style="">Fondé par Manon &amp; Roxanne</p>
+                            <p class="text-zinc-400" style="">Amoureux des chats depuis 2005</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery Section (Updated Images) -->
+    <section class="bg-zinc-50 border-zinc-100 border-b pt-12 pb-12" id="galerie">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex items-center justify-between mb-8">
+                <h2 class="text-xl font-semibold text-zinc-900 tracking-tight">La vie au café</h2>
+                <div class="flex gap-2">
+                   <div class="h-1 w-1 rounded-full bg-zinc-300"></div>
+                   <div class="h-1 w-1 rounded-full bg-zinc-300"></div>
+                   <div class="h-1 w-1 rounded-full bg-zinc-300"></div>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 h-[500px] md:h-96">
+                <div class="col-span-2 md:col-span-2 row-span-2 relative group overflow-hidden rounded-2xl">
+                    <img src="https://images.unsplash.com/photo-1519052537078-e6302a4968d4?q=80&amp;w=1600&amp;auto=format&amp;fit=crop" alt="Cat in cafe window" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" style="">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                        <p class="text-white font-medium text-sm">Vue sur rue depuis la vitrine</p>
+                    </div>
+                </div>
+                <div class="relative group overflow-hidden rounded-2xl bg-zinc-100">
+                    <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?q=80&amp;w=800&amp;auto=format&amp;fit=crop" alt="Cat near coffee" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                </div>
+                <div class="relative group overflow-hidden rounded-2xl bg-zinc-100">
+                    <img src="default" alt="Coffee shop interior" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" style="">
+                </div>
+                <div class="relative group overflow-hidden rounded-2xl bg-zinc-100">
+                    <img src="https://images.unsplash.com/photo-1495562569060-2eec28387c41?q=80&amp;w=800&amp;auto=format&amp;fit=crop" alt="Latte art cat" class="transition-transform duration-700 group-hover:scale-105 w-full h-full object-cover">
+                </div>
+                <div class="group overflow-hidden bg-zinc-100 rounded-2xl relative">
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Residents Section (Added 4 cats) -->
+    <section class="bg-white pt-24 pb-24" id="residents">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl font-semibold text-zinc-900 tracking-tight mb-4">Nos 8 Résidents Stars</h2>
+                <p class="text-zinc-500">
+                    Ils sont les véritables propriétaires des lieux. Apprenez à les connaître avant votre visite pour savoir qui viendra peut-être voler un peu de votre chantilly.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Cat Card 1: Luna -->
+                <div class="group rounded-2xl border border-zinc-100 bg-white hover:border-zinc-200 hover:shadow-lg hover:shadow-zinc-100/50 transition-all duration-300 overflow-hidden flex flex-col">
+                    <div class="aspect-square bg-zinc-100 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1513245543132-31f507417b26?q=80&amp;w=800&amp;auto=format&amp;fit=crop" alt="Luna" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute top-3 right-3 bg-white/90 backdrop-blur px-2 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider text-orange-600 border border-orange-100">La Diva</div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-lg font-semibold text-zinc-900 mb-1">Luna</h3>
+                        <p class="text-xs text-zinc-400 font-medium uppercase tracking-wide mb-3">Maine Coon • 3 ans</p>
+                        <div class="flex items-center gap-2 mt-auto">
+                            <span class="inline-flex items-center px-2 py-1 rounded bg-zinc-50 text-zinc-600 text-[10px] font-medium">Indépendante</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cat Card 2: Oliver -->
+                <div class="group rounded-2xl border border-zinc-100 bg-white hover:border-zinc-200 hover:shadow-lg hover:shadow-zinc-100/50 transition-all duration-300 overflow-hidden flex flex-col">
+                    <div class="aspect-square bg-zinc-100 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?q=80&amp;w=800&amp;auto=format&amp;fit=crop" alt="Oliver" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute top-3 right-3 bg-white/90 backdrop-blur px-2 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider text-emerald-600 border border-emerald-100">Le Dormeur</div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-lg font-semibold text-zinc-900 mb-1">Oliver</h3>
+                        <p class="text-xs text-zinc-400 font-medium uppercase tracking-wide mb-3">Européen Roux • 5 ans</p>
+                        <div class="flex items-center gap-2 mt-auto">
+                            <span class="inline-flex items-center px-2 py-1 rounded bg-zinc-50 text-zinc-600 text-[10px] font-medium">Câlin</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cat Card 3: Mochi -->
+                <div class="group rounded-2xl border border-zinc-100 bg-white hover:border-zinc-200 hover:shadow-lg hover:shadow-zinc-100/50 transition-all duration-300 overflow-hidden flex flex-col">
+                    <div class="aspect-square bg-zinc-100 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1513360371669-4adf3dd7dff8?q=80&amp;w=800&amp;auto=format&amp;fit=crop" alt="Mochi" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute top-3 right-3 bg-white/90 backdrop-blur px-2 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider text-blue-600 border border-blue-100">Le Joueur</div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-lg font-semibold text-zinc-900 mb-1">Mochi</h3>
+                        <p class="text-xs text-zinc-400 font-medium uppercase tracking-wide mb-3">Siamois Croisé • 2 ans</p>
+                        <div class="flex items-center gap-2 mt-auto">
+                            <span class="inline-flex items-center px-2 py-1 rounded bg-zinc-50 text-zinc-600 text-[10px] font-medium">Actif</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cat Card 4: Bagheera -->
+                <div class="group rounded-2xl border border-zinc-100 bg-white hover:border-zinc-200 hover:shadow-lg hover:shadow-zinc-100/50 transition-all duration-300 overflow-hidden flex flex-col">
+                    <div class="aspect-square bg-zinc-100 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?q=80&amp;w=800&amp;auto=format&amp;fit=crop" alt="Bagheera" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute top-3 right-3 bg-white/90 backdrop-blur px-2 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider text-purple-600 border border-purple-100">L'Ombre</div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-lg font-semibold text-zinc-900 mb-1">Bagheera</h3>
+                        <p class="text-xs text-zinc-400 font-medium uppercase tracking-wide mb-3">Bombay • 4 ans</p>
+                        <div class="flex items-center gap-2 mt-auto">
+                            <span class="inline-flex items-center px-2 py-1 rounded bg-zinc-50 text-zinc-600 text-[10px] font-medium">Timide</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cat Card 5: Simba -->
+                <div class="group rounded-2xl border border-zinc-100 bg-white hover:border-zinc-200 hover:shadow-lg hover:shadow-zinc-100/50 transition-all duration-300 overflow-hidden flex flex-col">
+                    <div class="aspect-square bg-zinc-100 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1561948955-570b270e7c36?q=80&amp;w=800&amp;auto=format&amp;fit=crop" alt="Simba" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute top-3 right-3 bg-white/90 backdrop-blur px-2 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider text-yellow-600 border border-yellow-100">Le Roi</div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-lg font-semibold text-zinc-900 mb-1">Simba</h3>
+                        <p class="text-xs text-zinc-400 font-medium uppercase tracking-wide mb-3">Persan • 6 ans</p>
+                        <div class="flex items-center gap-2 mt-auto">
+                            <span class="inline-flex items-center px-2 py-1 rounded bg-zinc-50 text-zinc-600 text-[10px] font-medium">Majestueux</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cat Card 6: Nala -->
+                <div class="group rounded-2xl border border-zinc-100 bg-white hover:border-zinc-200 hover:shadow-lg hover:shadow-zinc-100/50 transition-all duration-300 overflow-hidden flex flex-col">
+                    <div class="aspect-square bg-zinc-100 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1526336024174-e58f5cdd8e13?q=80&amp;w=800&amp;auto=format&amp;fit=crop" alt="Nala" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute top-3 right-3 bg-white/90 backdrop-blur px-2 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider text-rose-600 border border-rose-100">La Douce</div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-lg font-semibold text-zinc-900 mb-1">Nala</h3>
+                        <p class="text-xs text-zinc-400 font-medium uppercase tracking-wide mb-3">Ecaille de tortue • 2 ans</p>
+                        <div class="flex items-center gap-2 mt-auto">
+                            <span class="inline-flex items-center px-2 py-1 rounded bg-zinc-50 text-zinc-600 text-[10px] font-medium">Sociable</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cat Card 7: Gus -->
+                <div class="group rounded-2xl border border-zinc-100 bg-white hover:border-zinc-200 hover:shadow-lg hover:shadow-zinc-100/50 transition-all duration-300 overflow-hidden flex flex-col">
+                    <div class="aspect-square bg-zinc-100 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?q=80&amp;w=800&amp;auto=format&amp;fit=crop" alt="Gus" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute top-3 right-3 bg-white/90 backdrop-blur px-2 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider text-slate-600 border border-slate-100">Le Glouton</div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-lg font-semibold text-zinc-900 mb-1">Gus</h3>
+                        <p class="text-xs text-zinc-400 font-medium uppercase tracking-wide mb-3">British Shorthair • 4 ans</p>
+                        <div class="flex items-center gap-2 mt-auto">
+                            <span class="inline-flex items-center px-2 py-1 rounded bg-zinc-50 text-zinc-600 text-[10px] font-medium">Tranquille</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cat Card 8: Pixel -->
+                <div class="group rounded-2xl border border-zinc-100 bg-white hover:border-zinc-200 hover:shadow-lg hover:shadow-zinc-100/50 transition-all duration-300 overflow-hidden flex flex-col">
+                    <div class="aspect-square bg-zinc-100 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?q=80&amp;w=800&amp;auto=format&amp;fit=crop" alt="Pixel" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute top-3 right-3 bg-white/90 backdrop-blur px-2 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider text-teal-600 border border-teal-100">Le Geek</div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-lg font-semibold text-zinc-900 mb-1">Pixel</h3>
+                        <p class="text-xs text-zinc-400 font-medium uppercase tracking-wide mb-3">Sphynx • 3 ans</p>
+                        <div class="flex items-center gap-2 mt-auto">
+                            <span class="inline-flex items-center px-2 py-1 rounded bg-zinc-50 text-zinc-600 text-[10px] font-medium">Collant</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU SECTION (More Colorful) -->
+    <section id="menu" class="py-24 bg-white border-t border-zinc-100">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-orange-600 font-medium tracking-tight text-sm uppercase">Gourmandise</span>
+                <h2 class="text-3xl font-semibold text-zinc-900 tracking-tight mt-2 mb-4" style="">Encore plus de douceur</h2>
+                <p class="text-zinc-500">Fait maison, bio et local. Servi avec amour dans une ambiance joyeuse.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- Drinks Column - Colorful Card -->
+                <div class="bg-gradient-to-br from-amber-50 to-orange-50 rounded-3xl p-8 border border-amber-100 relative overflow-hidden">
+                    <!-- Decorative circle -->
+                    <div class="absolute -top-10 -right-10 w-40 h-40 bg-orange-100 rounded-full blur-3xl opacity-60"></div>
+
+                    <div class="flex items-center gap-4 text-amber-700 mb-8 relative z-10">
+                        <div class="p-3 bg-white rounded-xl shadow-sm shadow-amber-100">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="coffee" class="lucide lucide-coffee w-6 h-6 text-orange-600"><path d="M10 2v2"></path><path d="M14 2v2"></path><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"></path><path d="M6 2v2"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold tracking-tight">Boissons Chaudes</h3>
+                    </div>
+
+                    <div class="space-y-6 relative z-10">
+                        <div class="group flex items-center justify-between p-3 rounded-xl hover:bg-white/60 transition-colors cursor-default">
+                            <div>
+                                <div class="font-semibold text-zinc-800 text-sm">Espresso / Allongé</div>
+                                <p class="text-xs text-zinc-500 mt-1">Torréfaction locale, 100% Arabica</p>
+                            </div>
+                            <span class="text-sm font-bold text-orange-600 bg-white px-2 py-1 rounded-md shadow-sm">2.50€</span>
+                        </div>
+
+                        <div class="group flex items-center justify-between p-3 rounded-xl hover:bg-white/60 transition-colors cursor-default">
+                            <div>
+                                <div class="font-semibold text-zinc-800 text-sm">Cat-puccino</div>
+                                <p class="text-xs text-zinc-500 mt-1">Mousse de lait avec motif patte</p>
+                            </div>
+                            <span class="text-sm font-bold text-orange-600 bg-white px-2 py-1 rounded-md shadow-sm">4.50€</span>
+                        </div>
+
+                        <div class="group flex items-center justify-between p-3 rounded-xl hover:bg-white/60 transition-colors cursor-default">
+                            <div>
+                                <div class="font-semibold text-zinc-800 text-sm">Chocolat Viennois</div>
+                                <p class="text-xs text-zinc-500 mt-1">Chocolat Valrhona, chantilly</p>
+                            </div>
+                            <span class="text-sm font-bold text-orange-600 bg-white px-2 py-1 rounded-md shadow-sm">5.00€</span>
+                        </div>
+
+                        <div class="group flex items-center justify-between p-3 rounded-xl hover:bg-white/60 transition-colors cursor-default">
+                            <div class="">
+                                <div class="font-semibold text-zinc-800 text-sm">Matcha Latte</div>
+                                <p class="text-xs text-zinc-500 mt-1">Lait d'avoine, matcha bio</p>
+                            </div>
+                            <span class="text-sm font-bold text-orange-600 bg-white px-2 py-1 rounded-md shadow-sm">5.50€</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Food Column - Colorful Card -->
+                <div class="bg-gradient-to-br from-rose-50 to-pink-50 rounded-3xl p-8 border border-rose-100 relative overflow-hidden">
+                     <!-- Decorative circle -->
+                     <div class="absolute -bottom-10 -left-10 w-40 h-40 bg-rose-100 rounded-full blur-3xl opacity-60"></div>
+
+                    <div class="flex items-center gap-4 text-rose-700 mb-8 relative z-10">
+                         <div class="p-3 bg-white rounded-xl shadow-sm shadow-rose-100">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="cake-slice" class="lucide lucide-cake-slice w-6 h-6 text-rose-500"><path d="M16 13H3"></path><path d="M16 17H3"></path><path d="m7.2 7.9-3.388 2.5A2 2 0 0 0 3 12.01V20a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-8.654c0-2-2.44-6.026-6.44-8.026a1 1 0 0 0-1.082.057L10.4 5.6"></path><circle cx="9" cy="7" r="2"></circle></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold tracking-tight">Douceurs &amp; Salé</h3>
+                    </div>
+
+                    <div class="space-y-6 relative z-10">
+                        <div class="group flex items-center justify-between p-3 rounded-xl hover:bg-white/60 transition-colors cursor-default">
+                            <div>
+                                <div class="font-semibold text-zinc-800 text-sm">Cookie "Patte de Chat"</div>
+                                <p class="text-xs text-zinc-500 mt-1">Chocolat noir, noisettes</p>
+                            </div>
+                            <span class="text-sm font-bold text-rose-600 bg-white px-2 py-1 rounded-md shadow-sm">3.50€</span>
+                        </div>
+
+                        <div class="group flex items-center justify-between p-3 rounded-xl hover:bg-white/60 transition-colors cursor-default">
+                            <div>
+                                <div class="font-semibold text-zinc-800 text-sm">Cheesecake New-Yorkais</div>
+                                <p class="text-xs text-zinc-500 mt-1">Coulis fruits rouges</p>
+                            </div>
+                            <span class="text-sm font-bold text-rose-600 bg-white px-2 py-1 rounded-md shadow-sm">6.00€</span>
+                        </div>
+
+                        <div class="group flex items-center justify-between p-3 rounded-xl hover:bg-white/60 transition-colors cursor-default">
+                            <div class="">
+                                <div class="font-semibold text-zinc-800 text-sm">Avocado Toast</div>
+                                <p class="text-xs text-zinc-500 mt-1">Pain levain, graines, oeuf</p>
+                            </div>
+                            <span class="text-sm font-bold text-rose-600 bg-white px-2 py-1 rounded-md shadow-sm">9.50€</span>
+                        </div>
+
+                         <div class="group flex items-center justify-between p-3 rounded-xl hover:bg-white/60 transition-colors cursor-default">
+                            <div class="">
+                                <div class="font-semibold text-zinc-800 text-sm">Buddha Bowl</div>
+                                <p class="text-xs text-zinc-500 mt-1">Quinoa, légumes rôtis</p>
+                            </div>
+                            <span class="text-sm font-bold text-rose-600 bg-white px-2 py-1 rounded-md shadow-sm">12.50€</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="mt-16 text-center">
+                 <a href="#reservation" class="inline-flex items-center justify-center h-9 px-4 text-xs font-medium text-zinc-600 bg-zinc-50 border border-zinc-200 rounded-full hover:bg-zinc-100 hover:text-zinc-900 transition-all shadow-sm">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="download" class="lucide lucide-download w-3.5 h-3.5 mr-2"><path d="M12 15V3"></path><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="m7 10 5 5 5-5"></path></svg>
+                    Télécharger le menu complet (PDF)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-zinc-900 text-zinc-400 py-12 border-t border-zinc-800">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+            <div>
+                <a href="#" class="text-white font-semibold tracking-tighter text-lg flex items-center gap-2 mb-4">
+                    CAT'FÉ
+                </a>
+                <p class="text-sm max-w-xs leading-relaxed text-zinc-500">
+                    Le premier bar à chats du quartier. <br>
+                    12 Rue des félins, 75011 Paris<br>
+                    Mardi - Dimanche : 10h - 19h
+                </p>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-8 sm:gap-12 text-sm">
+                <div class="flex flex-col gap-3">
+                    <span class="text-zinc-100 font-medium text-xs uppercase tracking-wider">À propos</span>
+                    <a href="#" class="hover:text-white transition-colors">L'équipe</a>
+                    <a href="#" class="hover:text-white transition-colors">Nos éleveurs</a>
+                    <a href="#" class="hover:text-white transition-colors">Règlement intérieur</a>
+                </div>
+                <div class="flex flex-col gap-3">
+                    <span class="text-zinc-100 font-medium text-xs uppercase tracking-wider">Social</span>
+                    <a href="#" class="hover:text-white transition-colors">Instagram</a>
+                    <a href="#" class="hover:text-white transition-colors">TikTok</a>
+                    <a href="#" class="hover:text-white transition-colors">Facebook</a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-6xl mx-auto px-6 mt-12 pt-8 border-t border-zinc-800 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-zinc-600">
+            <p>© 2024 CAT'FÉ Paris. Tous droits réservés.</p>
+            <div class="flex gap-6">
+                <a href="#" class="hover:text-zinc-400">Mentions légales</a>
+                <a href="#" class="hover:text-zinc-400">Confidentialité</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body></html>
